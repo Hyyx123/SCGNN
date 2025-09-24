@@ -1,0 +1,14 @@
+{
+    "num_nodes": {
+        "min": 0,
+        "max": 500
+    },
+    "degree_avg": {
+        "max": 1.5
+    },
+    "degree_max": {
+        "max": 50
+    },
+    "random_seed": 0,
+    "limit": 1200
+}
